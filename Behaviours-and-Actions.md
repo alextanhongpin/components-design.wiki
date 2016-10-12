@@ -4,7 +4,7 @@ _Actions_ are pure functions that are tied to views. They have the minimum infor
 
 _Handlers_ receives information from the **Actions** and decides what to carry out. They do not have information for neither the view or the models but can produce the next state.
 
-_Behaviours_ are the result of the actions that has been handled. It will usually be a change in the Model which will then be reflected on the View.
+_Behaviours_ are the result of the actions that has been handled. It will usually return a new application state (immutable) and optionally display the changes on the View.
 
 Actions and Handlers made up the Controllers in a typical MVC architecture. They contain business logics that will trigger a change in the models(states) and elicit behaviours.
 
@@ -16,4 +16,30 @@ Actions and Handlers made up the Controllers in a typical MVC architecture. They
 + Handlers are usually state machines that are responsible to produce the desired output.
 + Service calls are included in the Handlers.
 
+E.g. OnClickButton
 
+```javascript
+/*
+ * Actions
+**/
+function onClick(tagName) {
+    const el = document.querySelector(tagName);
+    return new Promise((resolve, reject) => {
+        el.addEventListener('click', (evt) => {
+            resolve(evt);
+        }, false);
+    });
+}
+
+/*
+ * Handlers
+**/
+function logHandler(params) {
+    console.log(params);
+}
+
+onClick('button').then(logHandler)
+
+
+
+```
