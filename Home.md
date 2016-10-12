@@ -47,6 +47,8 @@ There are three major considerations to be taken in components design:
 - **Structure & Composition** - Describes how the components are structure and composed from atoms to organism)
 - **Behaviour & Actions** - Describes the interaction between users and the components, and the expected outcome from the interaction)
 
+---
+
 ### DRAFTS
 + Models - Defining the right Model
 + Views - Separating Logic from Views
