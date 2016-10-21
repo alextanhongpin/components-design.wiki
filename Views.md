@@ -1,12 +1,12 @@
-Views
+#Views
 
 > Design should be simple, and that is why it is complicated.
 
+Views from a different perspective:
 
-For users, the View is a static/interactable component with known functionality. 
-For designers, the View is a pretty thing on the screen.
-For developers, the View is a dumb view that displays a model.
-
++ For **users**, the View is a static/interactable component with known functionality. 
++ For **designers**, the View is a pretty thing on the screen.
++ For **developers**, the View is a dumb view that displays a model.
 
 ### So what is a View?
 
@@ -28,9 +28,16 @@ For developers, the View is a dumb view that displays a model.
 + Build atomic components, large components are build through composition.
 + Dynamic Views are interactable
 + Dynamic Views change based on the data that is passed in.
-+ Dynamic views handles empty states, normal state, paginated state, loading state, etc.
-+ Views have lifecycles - componentWillMount, componentDidMount, componentWillUnmount.
++ Dynamic Views handles empty states, normal state, paginated state, loading state, etc.
++ Separate Views based on lifecycles, and add the appropriate hooks to the lifecycles.
++ Communicate with the component lifecycles using Publish/Subscribe pattern.
++ Views have lifecycles - componentWillMount, componentDidMount, componentWillUnmount, componentWillReceiveProps, etc. 
++ Business logic should not be placed in the lifecycle.
 + Views can be added, removed, or updated from the parent.
++ View can be disabled, enabled, or muted (state), or made immutable.
++ View can handle empty Model
++ View should accept only the desired models
++ 
 
 ### CSS Tips
 

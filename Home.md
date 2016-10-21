@@ -12,6 +12,7 @@ Components can be static (mainly responsible for presentations) or dynamic (user
 
 
 
+
 ### Native and Custom components
 
 There are three major platforms - iOS, Android and Web. For every platform there are a list of predefined components. While they share different naming, their usage is similar (Textfield in iOS vs <input/> in HTML). Conform to the standard practice by using native components when possible and avoid creating new standards. 
@@ -49,7 +50,7 @@ There are three major considerations to be taken in components design:
 
 ---
 
-### DRAFTS
+### *DRAFTS*
 + Models - Defining the right Model
 + Views - Separating Logic from Views
 + Handlers - Creating reusable logics
